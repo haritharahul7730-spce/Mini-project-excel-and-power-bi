@@ -56,5 +56,7 @@ Dashboard Sheet-il 3 Charts:
 - Hypertension is the most common condition
 - Most people are Overweight / Obese
 
-## Tools Used
-MS Excel, Power BI Desktop, GitHub
+## Dashboard Charts
+![Bar Chart](bar%20chart.png)
+![Pie Chart](pie%20chart.png)
+![Scatter Chart](scatter.png)
